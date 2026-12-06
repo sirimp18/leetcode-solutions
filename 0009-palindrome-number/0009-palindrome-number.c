@@ -13,8 +13,5 @@ bool isPalindrome(int x) {
         reversedHalf = (reversedHalf * 10) + (x % 10);
         x /= 10;
     }
-
-    // For even-length numbers: x == reversedHalf (e.g., 1221 -> x = 12, reversedHalf = 12)
-    // For odd-length numbers: x == reversedHalf / 10 (e.g., 121 -> x = 1, reversedHalf = 12)
     return (x == reversedHalf) || (x == reversedHalf / 10);
 }
